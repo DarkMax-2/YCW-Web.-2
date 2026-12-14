@@ -5939,3 +5939,9 @@ h2 em{font-weight:inherit;color:var(--gd,#A98230)}
 
 /* odd ninth objective stretches across the row on tablets (the browser rewrites the style attribute, so match the data attribute) */
 @media(min-width:641px) and (max-width:1024px){.objective[data-n="09"]{grid-column:1/-1}}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  font-size: 80%;
+}
